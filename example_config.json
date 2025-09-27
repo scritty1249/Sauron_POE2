@@ -1,0 +1,12 @@
+{
+    "poe2": {
+        "token": "XXX"
+    },
+    "pushover": {
+        "token": "XXX"
+    },
+    "settings": {
+        "push-target-user": "XXX",
+        "push-notif-sound": "XXX"
+    }
+}
